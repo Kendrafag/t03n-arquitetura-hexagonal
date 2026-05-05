@@ -54,4 +54,9 @@ public class PedidoDTO {
     public void setValorTotal(Double valorTotal) {
         this.valorTotal = valorTotal;
     }
+
+    public String getCustomerId() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getCustomerId'");
+    }
 }
